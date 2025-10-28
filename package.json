@@ -1,5 +1,5 @@
 {
-  "name": "bitrefill-mcp-server",
+  "name": "@iflow-mcp/bitrefill-mcp-server",
   "version": "0.3.0",
   "description": "Shop for gift cards, mobile refills, and digital services on Bitrefill using cryptocurrency",
   "keywords": [
